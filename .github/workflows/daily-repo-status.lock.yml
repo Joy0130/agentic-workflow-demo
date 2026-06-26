@@ -374,6 +374,7 @@ jobs:
           retention-days: 1
 
   agent:
+    engine: copilot
     needs: activation
     if: needs.activation.outputs.daily_ai_credits_exceeded != 'true'
     runs-on: ubuntu-latest
